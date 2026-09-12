@@ -1,0 +1,6 @@
+{
+  "name": "Namma Biz Hub",
+  "description": "Helping Local Businesses Move Forward. A founder-led initiative focused on local businesses, technology, useful ideas, learning and growth.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

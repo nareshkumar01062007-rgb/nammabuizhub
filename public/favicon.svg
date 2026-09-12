@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500">
+  <defs>
+    <linearGradient id="favRing" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ef4444" />
+      <stop offset="25%" stop-color="#f97316" />
+      <stop offset="50%" stop-color="#eab308" />
+      <stop offset="75%" stop-color="#ec4899" />
+      <stop offset="100%" stop-color="#8b5cf6" />
+    </linearGradient>
+    <linearGradient id="favGold" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#c27814" />
+      <stop offset="100%" stop-color="#f5ba42" />
+    </linearGradient>
+  </defs>
+  <circle cx="250" cy="250" r="236" fill="none" stroke="url(#favRing)" stroke-width="26" />
+  <circle cx="250" cy="250" r="222" fill="#faf8f5" />
+  <!-- Sprout Leaves -->
+  <path d="M 215 188 C 175 180 162 142 196 128 C 220 118 226 156 215 188 Z" fill="#0b3829" />
+  <path d="M 222 188 C 210 164 218 138 238 140 C 248 142 246 168 222 188 Z" fill="#c27814" />
+  <!-- Growth Bars -->
+  <rect x="238" y="166" width="16" height="24" rx="4" fill="#0b3829" />
+  <rect x="260" y="148" width="16" height="42" rx="4" fill="#0b3829" />
+  <rect x="282" y="130" width="16" height="60" rx="4" fill="#0b3829" />
+  <rect x="304" y="104" width="16" height="86" rx="4" fill="#0b3829" />
+  <!-- Arrow -->
+  <path d="M 234 144 C 265 125 292 98 322 62 L 315 57 L 338 56 L 333 80 L 327 75 C 298 108 270 134 238 152 Z" fill="url(#favGold)" />
+  <!-- Text Namma Biz Hub -->
+  <text x="250" y="244" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="900" font-size="82" fill="#09291e">Namma</text>
+  <text x="250" y="316" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="900" font-size="82">
+    <tspan fill="#b87e28">Biz </tspan><tspan fill="#09291e">Hub</tspan>
+  </text>
+</svg>
